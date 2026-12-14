@@ -1,0 +1,6 @@
+ultralytics==8.4.237
+opencv-python
+pandas
+numpy
+matplotlib
+seaborn
